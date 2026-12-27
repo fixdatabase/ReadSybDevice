@@ -18,6 +18,12 @@ Sybase ASE 数据库无法联机时，ReadSybDevice 可离线分析设备文件�
 | 仅存日志设备 | 查找与关键表有关的事务，评估现存日志能覆盖的变更范围。 |
 | 分区无法挂载 | 扫描磁盘镜像，提取 ASE 碎片并判断能否重建设备文件。 |
 
+## 提取前先核对设备范围
+
+一个 ASE 业务库的数据和日志可能分布在多个设备上。先列出所有相关设备，避免仅凭一个 `.dat` 文件名判断材料是否齐全。如果只有部分对象无法访问，可以检查 `sysobjects` 等系统表和对应索引。备份无法正常装载时，还可检查其中的可读数据页。
+
+另一次 ASE 15.7 SP103 项目中，Linux ext4 分区无法挂载。工程师在磁盘镜像中识别并重组设备文件碎片，恢复了客户指定的病案库。原案中的 500 GB 是项目数据库规模，验收范围限定在指定病案库。
+
 ## 软件界面
 
 ![表行数及空间统计用于确定检查顺序，记录完整性还需结合业务报表核验。](public-ReadSybDevice-01-TableStats-Yuhan.jpg)
@@ -44,4 +50,4 @@ Windows 上一套 21.1 GB 的 ASE 12.5.0.3 数据库因设备文件部分受损�
 
 ---
 
-根据北京雨翰数据技术有限公司公众号 ReadSybDevice 产品介绍整理。 · [技术指南](https://github.com/fixdatabase/database-recovery-guide/blob/main/README.zh-CN.md) · [客户案例](https://github.com/fixdatabase/database-recovery-cases/blob/main/README.zh-CN.md)
+[微信公众号原文](https://mp.weixin.qq.com/s?__biz=MzY5NjU1NjM3Ng==&mid=2247483743&idx=1&sn=3b25eb72255b728740f40b7af2265950&chksm=f46a4f68c31dc67e59b250b2509e31c86c0d9391d6e23701663bdf75a4e2d14fe47cb11b5d4d#rd) · 2026-12-26 · [技术指南](https://github.com/fixdatabase/database-recovery-guide/blob/main/README.zh-CN.md) · [客户案例](https://github.com/fixdatabase/database-recovery-cases/blob/main/README.zh-CN.md)

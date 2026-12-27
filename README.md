@@ -18,6 +18,12 @@ Preserve the originals and work on copies. Identify the tables and time range yo
 | Only log devices survive | Locate retained transactions for priority tables. The available history depends on which log records remain. |
 | A volume cannot be mounted | Inspect a disk image for ASE fragments and determine whether device files can be reconstructed. |
 
+## Map database devices before extraction
+
+One ASE database may span several data and log devices. Inventory all of them before deciding what a single `.dat` file contains. When only some objects fail, inspect the relevant system tables such as `sysobjects` and their indexes. If a backup fails to load, check which pages remain readable.
+
+In a separate ASE 15.7 SP103 case, a Linux ext4 partition would not mount. The team identified device fragments in a disk image, reconstructed the devices and recovered the medical records database the customer specified. The reported 500 GB describes the environment. The customer assessed the requested database separately.
+
 ## Inside the tool
 
 ![Table statistics help prioritize checks. Compare row counts with business reports.](public-ReadSybDevice-01-TableStats-Yuhan.jpg)
@@ -44,4 +50,4 @@ This repository contains product documentation. For software access or a recover
 
 ---
 
-Adapted from the ReadSybDevice product introduction by [FixDatabase](https://github.com/fixdatabase). · [Recovery guides](https://github.com/fixdatabase/database-recovery-guide) · [Case studies](https://github.com/fixdatabase/database-recovery-cases)
+[Original WeChat article in Chinese](https://mp.weixin.qq.com/s?__biz=MzY5NjU1NjM3Ng==&mid=2247483743&idx=1&sn=3b25eb72255b728740f40b7af2265950&chksm=f46a4f68c31dc67e59b250b2509e31c86c0d9391d6e23701663bdf75a4e2d14fe47cb11b5d4d#rd) · 2026-12-26 · [Recovery guides](https://github.com/fixdatabase/database-recovery-guide) · [Case studies](https://github.com/fixdatabase/database-recovery-cases)
