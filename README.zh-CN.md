@@ -36,6 +36,12 @@ Sybase ASE 数据库无法联机时，ReadSybDevice 可离线分析设备文件�
 
 ## 项目实例
 
+### [某运营商校讯通 1.2TB Sybase ASE 数据库损坏恢复案例](https://github.com/fixdatabase/database-recovery-cases/blob/main/sybase-ase-xiaoxuntong.zh-CN.md)
+
+生产库和压缩备份同时受损，整库还原在 98% 时中断。工程师先用 32 GiB 设备文件样本核对教师表的字段和索引，再从受损备份中按页提取学生、家长和教师记录。
+
+### Sybase ASE 12.5.0.3 报错 692
+
 Windows 上一套 21.1 GB 的 ASE 12.5.0.3 数据库因设备文件部分受损无法联机，服务器记录错误 692。工程师分析两份数据设备和两份日志设备，提取业务记录及对象定义。客户反馈恢复后软件运行正常。
 
 [查看详细记录](https://www.fixdatabase.com/news/112)

@@ -34,7 +34,13 @@ Table statistics help prioritize checks. Compare row counts with business report
 
 View definition from the same project. Check columns and referenced tables before testing queries.
 
-## From a recovery project
+## Recovery cases
+
+### [Recovering a telecom operator’s damaged 1.2 TB Sybase ASE database for Xiaoxuntong](https://github.com/fixdatabase/database-recovery-cases/blob/main/sybase-ase-xiaoxuntong.md)
+
+The production database and its compressed backup were both damaged. The restore stopped at 98%. Engineers verified the teacher table’s columns and indexes using a 32 GiB device file sample, then extracted student, parent and teacher records page by page from the damaged backup.
+
+### Error 692 in Sybase ASE 12.5.0.3
 
 On Windows, a 21.1 GB ASE 12.5.0.3 database could not come online after partial device damage. The server reported error 692. Engineers examined two data devices and two log devices, recovered rows and object definitions, and the customer reported that the application ran normally.
 
