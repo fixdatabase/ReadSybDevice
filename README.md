@@ -36,6 +36,10 @@ View definition from the same project. Check columns and referenced tables befor
 
 ## Recovery cases
 
+### [Does “online” in the ASE log mean the application database is ready?](https://github.com/fixdatabase/database-recovery-cases/blob/main/sybase-ase-aix-jxc-269gb.md)
+
+After a disk array failure on AIX, the 269 GB JXC database could not come online. This case separates engine status, recovery actions and application access in the startup log.
+
 ### [Recovering a telecom operator’s damaged 1.2 TB Sybase ASE database for Xiaoxuntong](https://github.com/fixdatabase/database-recovery-cases/blob/main/sybase-ase-xiaoxuntong.md)
 
 The production database and its compressed backup were both damaged. The restore stopped at 98%. Engineers verified the teacher table’s columns and indexes using a 32 GiB device file sample, then extracted student, parent and teacher records page by page from the damaged backup.

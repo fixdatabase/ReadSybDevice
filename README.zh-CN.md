@@ -36,6 +36,10 @@ Sybase ASE 数据库无法联机时，ReadSybDevice 可离线分析设备文件�
 
 ## 项目实例
 
+### [ASE 日志里有 online，业务库就能用了吗？](https://github.com/fixdatabase/database-recovery-cases/blob/main/sybase-ase-aix-jxc-269gb.zh-CN.md)
+
+AIX 磁盘阵列故障后，269 GB 的 JXC 库无法联机。对照启动日志，分别判断引擎状态、数据库恢复动作和业务访问结果。
+
 ### [某运营商校讯通 1.2TB Sybase ASE 数据库损坏恢复案例](https://github.com/fixdatabase/database-recovery-cases/blob/main/sybase-ase-xiaoxuntong.zh-CN.md)
 
 生产库和压缩备份同时受损，整库还原在 98% 时中断。工程师先用 32 GiB 设备文件样本核对教师表的字段和索引，再从受损备份中按页提取学生、家长和教师记录。
