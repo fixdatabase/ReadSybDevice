@@ -36,6 +36,10 @@ View definition from the same project. Check columns and referenced tables befor
 
 ## Recovery cases
 
+### [How to read a master database recovery failure in the ASE startup log](https://github.com/fixdatabase/database-recovery-cases/blob/main/sybase-ase-aix-master-200gb.md)
+
+After an unexpected power loss on AIX, a Sybase ASE 12.5.2 instance failed to start. The checkpoint error and exit message show where recovery of master stopped.
+
 ### [Does “online” in the ASE log mean the application database is ready?](https://github.com/fixdatabase/database-recovery-cases/blob/main/sybase-ase-aix-jxc-269gb.md)
 
 After a disk array failure on AIX, the 269 GB JXC database could not come online. This case separates engine status, recovery actions and application access in the startup log.

@@ -36,6 +36,10 @@ Sybase ASE 数据库无法联机时，ReadSybDevice 可离线分析设备文件�
 
 ## 项目实例
 
+### [ASE 启动日志里的 master 恢复失败怎么看？](https://github.com/fixdatabase/database-recovery-cases/blob/main/sybase-ase-aix-master-200gb.zh-CN.md)
+
+AIX 服务器异常掉电后，Sybase ASE 12.5.2 实例无法启动。结合检查点报错和退出信息，定位 master 库恢复失败的阶段。
+
 ### [ASE 日志里有 online，业务库就能用了吗？](https://github.com/fixdatabase/database-recovery-cases/blob/main/sybase-ase-aix-jxc-269gb.zh-CN.md)
 
 AIX 磁盘阵列故障后，269 GB 的 JXC 库无法联机。对照启动日志，分别判断引擎状态、数据库恢复动作和业务访问结果。
