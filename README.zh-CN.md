@@ -64,4 +64,4 @@ Windows 上一套 21.1 GB 的 ASE 12.5.0.3 数据库因设备文件部分受损�
 
 ---
 
-[微信公众号原文](https://mp.weixin.qq.com/s?__biz=MzY5NjU1NjM3Ng==&mid=2247483743&idx=1&sn=3b25eb72255b728740f40b7af2265950&chksm=f46a4f68c31dc67e59b250b2509e31c86c0d9391d6e23701663bdf75a4e2d14fe47cb11b5d4d#rd) · 2026-12-26 · [技术指南](https://github.com/fixdatabase/database-recovery-guide/blob/main/README.zh-CN.md) · [客户案例](https://github.com/fixdatabase/database-recovery-cases/blob/main/README.zh-CN.md)
+[技术指南](https://github.com/fixdatabase/database-recovery-guide/blob/main/README.zh-CN.md) · [客户案例](https://github.com/fixdatabase/database-recovery-cases/blob/main/README.zh-CN.md)

@@ -64,4 +64,4 @@ This repository contains product documentation. For software access or a recover
 
 ---
 
-[Original WeChat article in Chinese](https://mp.weixin.qq.com/s?__biz=MzY5NjU1NjM3Ng==&mid=2247483743&idx=1&sn=3b25eb72255b728740f40b7af2265950&chksm=f46a4f68c31dc67e59b250b2509e31c86c0d9391d6e23701663bdf75a4e2d14fe47cb11b5d4d#rd) · 2026-12-26 · [Recovery guides](https://github.com/fixdatabase/database-recovery-guide) · [Case studies](https://github.com/fixdatabase/database-recovery-cases)
+[Recovery guides](https://github.com/fixdatabase/database-recovery-guide) · [Case studies](https://github.com/fixdatabase/database-recovery-cases)
