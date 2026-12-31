@@ -36,6 +36,10 @@ Sybase ASE 数据库无法联机时，ReadSybDevice 可离线分析设备文件�
 
 ## 项目实例
 
+### [ASE 设备文件大小相同，能当成副本吗？](https://github.com/fixdatabase/database-recovery-cases/blob/main/sybase-ase-windows-his-raid.zh-CN.md)
+
+医院 HIS 的 60 GB 业务库因 RAID 故障无法联机。对照设备文件清单、应用主界面和门诊查询结果，区分各自能验证的内容。
+
 ### [ASE 启动日志里的 master 恢复失败怎么看？](https://github.com/fixdatabase/database-recovery-cases/blob/main/sybase-ase-aix-master-200gb.zh-CN.md)
 
 AIX 服务器异常掉电后，Sybase ASE 12.5.2 实例无法启动。结合检查点报错和退出信息，定位 master 库恢复失败的阶段。

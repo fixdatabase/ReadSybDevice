@@ -36,6 +36,10 @@ View definition from the same project. Check columns and referenced tables befor
 
 ## Recovery cases
 
+### [Are ASE device files of the same size copies of each other?](https://github.com/fixdatabase/database-recovery-cases/blob/main/sybase-ase-windows-his-raid.md)
+
+A RAID failure left a hospital’s 60 GB HIS database offline. The case examines what the device file listing, application screen and outpatient query results can each verify.
+
 ### [How to read a master database recovery failure in the ASE startup log](https://github.com/fixdatabase/database-recovery-cases/blob/main/sybase-ase-aix-master-200gb.md)
 
 After an unexpected power loss on AIX, a Sybase ASE 12.5.2 instance failed to start. The checkpoint error and exit message show where recovery of master stopped.
