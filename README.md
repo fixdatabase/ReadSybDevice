@@ -36,6 +36,10 @@ View definition from the same project. Check columns and referenced tables befor
 
 ## Recovery cases
 
+### [ASE error 3401: What does the checkpoint message tell us?](https://github.com/fixdatabase/database-recovery-cases/blob/main/sybase-ase-3401-checkpoint-makop.md)
+
+Three application databases could not come online. This case explains the checkpoint error and how to match each set of books to its database.
+
 ### [Are ASE device files of the same size copies of each other?](https://github.com/fixdatabase/database-recovery-cases/blob/main/sybase-ase-windows-his-raid.md)
 
 A RAID failure left a hospital’s 60 GB HIS database offline. The case examines what the device file listing, application screen and outpatient query results can each verify.

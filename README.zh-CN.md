@@ -36,6 +36,10 @@ Sybase ASE 数据库无法联机时，ReadSybDevice 可离线分析设备文件�
 
 ## 项目实例
 
+### [ASE 报错 3401，检查点提示说明了什么？](https://github.com/fixdatabase/database-recovery-cases/blob/main/sybase-ase-3401-checkpoint-makop.zh-CN.md)
+
+三个业务库无法联机。案例解读检查点报错，并说明如何通过账套管理列表核对账套与数据库的对应关系。
+
 ### [ASE 设备文件大小相同，能当成副本吗？](https://github.com/fixdatabase/database-recovery-cases/blob/main/sybase-ase-windows-his-raid.zh-CN.md)
 
 医院 HIS 的 60 GB 业务库因 RAID 故障无法联机。对照设备文件清单、应用主界面和门诊查询结果，区分各自能验证的内容。
