@@ -36,6 +36,10 @@ View definition from the same project. Check columns and referenced tables befor
 
 ## Recovery cases
 
+### [How to investigate ASE errors 1142 and 1108 together](https://github.com/fixdatabase/database-recovery-cases/blob/main/sybase-ase-raid-1142-1108.md)
+
+A RAID failure left a 36 GB health insurance interface database offline. Compare the OAM page error and the extent deallocation error, then check the object and index IDs.
+
 ### [ASE error 3401: What does the checkpoint message tell us?](https://github.com/fixdatabase/database-recovery-cases/blob/main/sybase-ase-3401-checkpoint-makop.md)
 
 Three application databases could not come online. This case explains the checkpoint error and how to match each set of books to its database.

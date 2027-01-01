@@ -36,6 +36,10 @@ Sybase ASE 数据库无法联机时，ReadSybDevice 可离线分析设备文件�
 
 ## 项目实例
 
+### [ASE 报错 1142 和 1108，怎样对照排查？](https://github.com/fixdatabase/database-recovery-cases/blob/main/sybase-ase-raid-1142-1108.zh-CN.md)
+
+RAID 故障后，36 GB 的医保接口库无法联机。对照 OAM 页检查和分配区释放报错，核对对象与索引编号。
+
 ### [ASE 报错 3401，检查点提示说明了什么？](https://github.com/fixdatabase/database-recovery-cases/blob/main/sybase-ase-3401-checkpoint-makop.zh-CN.md)
 
 三个业务库无法联机。案例解读检查点报错，并说明如何通过账套管理列表核对账套与数据库的对应关系。
