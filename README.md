@@ -36,6 +36,10 @@ View definition from the same project. Check columns and referenced tables befor
 
 ## Recovery cases
 
+### [Why did two sets of ASE device files involve three business databases?](https://github.com/fixdatabase/database-recovery-cases/blob/main/sybase-ase-eking-goldtop.md)
+
+Two file lists show 17 entries. Three databases could not come online. See how to cross-check recovered records using shipping notices and item numbers in GOLDTOP ERP.
+
 ### [How to investigate ASE errors 1142 and 1108 together](https://github.com/fixdatabase/database-recovery-cases/blob/main/sybase-ase-raid-1142-1108.md)
 
 A RAID failure left a 36 GB health insurance interface database offline. Compare the OAM page error and the extent deallocation error, then check the object and index IDs.

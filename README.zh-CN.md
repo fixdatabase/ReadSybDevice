@@ -36,6 +36,10 @@ Sybase ASE 数据库无法联机时，ReadSybDevice 可离线分析设备文件�
 
 ## 项目实例
 
+### [两组 ASE 设备文件，为什么涉及三个业务库？](https://github.com/fixdatabase/database-recovery-cases/blob/main/sybase-ase-eking-goldtop.zh-CN.md)
+
+两张文件清单共列出 17 个条目，三个业务库无法联机。结合 GOLDTOP ERP 出货通知单与品号列表，核对恢复后的业务记录。
+
 ### [ASE 报错 1142 和 1108，怎样对照排查？](https://github.com/fixdatabase/database-recovery-cases/blob/main/sybase-ase-raid-1142-1108.zh-CN.md)
 
 RAID 故障后，36 GB 的医保接口库无法联机。对照 OAM 页检查和分配区释放报错，核对对象与索引编号。
